@@ -6,3 +6,5 @@ El juego es un único archivo HTML. Para probarlo, descárgalo y ábrelo en Chro
 No necesita instalación ni conexión a internet.
 
 Uso exclusivamente académico. Sin fines comerciales. Todos los derechos reservados.
+
+Extra: Desbloquear todos los niveles del juego: 200720072005
